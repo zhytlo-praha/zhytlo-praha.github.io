@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zhytlo-praha.github.io/sitemap.xml
